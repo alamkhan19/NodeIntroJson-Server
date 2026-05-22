@@ -1,0 +1,21 @@
+{
+  "students": [
+    {
+      "name": "Aysu",
+      "surname": "YeniQuliyeva",
+      "age": 26,
+      "isStudent": true,
+      "id": "2"
+    },
+    {
+      "id": "eb72"
+    },
+    {
+      "id": "85c0",
+      "name": "Elvin",
+      "surname": "Agayev",
+      "age": 24,
+      "isStudent": true
+    }
+  ]
+}
